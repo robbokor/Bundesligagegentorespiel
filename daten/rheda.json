@@ -1,5 +1,5 @@
 {
-  "stand": "2026-11-29T14:25:43.447Z",
+  "stand": "2026-11-30T17:11:31.535Z",
   "quelle": "fussball.de",
   "hinweis": "Nur Spielpaarungen. Die Ergebnisse sind auf fussball.de nicht maschinenlesbar und werden in der Anwendung von Hand nachgetragen.",
   "mannschaften": [
@@ -10,16 +10,6 @@
       "liga": "Verbandsliga",
       "spiele": [
         {
-          "nr": "202019033",
-          "datum": "2026-09-29",
-          "zeit": "19:15",
-          "wettbewerb": "Kreispokal",
-          "art": "pokal",
-          "heim": false,
-          "gegner": "TuS Westf. Neuenkirchen",
-          "abgesetzt": true
-        },
-        {
           "nr": "211097065",
           "datum": "2026-10-04",
           "zeit": "15:00",
@@ -27,7 +17,7 @@
           "art": "liga",
           "heim": true,
           "gegner": "Rot Weiss Ahlen",
-          "abgesetzt": false
+          "abgesetzt": true
         },
         {
           "nr": "211097075",
@@ -207,6 +197,16 @@
           "art": "liga",
           "heim": true,
           "gegner": "SV Eintracht Ahaus",
+          "abgesetzt": false
+        },
+        {
+          "nr": "211097185",
+          "datum": "2027-04-18",
+          "zeit": "15:00",
+          "wettbewerb": "Verbandsliga",
+          "art": "liga",
+          "heim": false,
+          "gegner": "Rot Weiss Ahlen",
           "abgesetzt": true
         }
       ]
