@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-02T00:02:27.114Z",
+  "stand": "2026-12-03T05:20:28.736Z",
   "quelle": "fussball.de",
   "hinweis": "Nur Spielpaarungen. Die Ergebnisse sind auf fussball.de nicht maschinenlesbar und werden in der Anwendung von Hand nachgetragen.",
   "mannschaften": [
@@ -318,16 +318,6 @@
           "abgesetzt": false
         },
         {
-          "nr": "210730112",
-          "datum": "2026-12-03",
-          "zeit": "18:30",
-          "wettbewerb": "Kreisliga A",
-          "art": "liga",
-          "heim": false,
-          "gegner": "SV Schwarz-Gelb Bokel",
-          "abgesetzt": false
-        },
-        {
           "nr": "210730113",
           "datum": "2026-12-06",
           "zeit": "12:00",
@@ -335,6 +325,16 @@
           "art": "liga",
           "heim": true,
           "gegner": "SV Avenwedde II",
+          "abgesetzt": false
+        },
+        {
+          "nr": "210730112",
+          "datum": "2026-12-10",
+          "zeit": "18:30",
+          "wettbewerb": "Kreisliga A",
+          "art": "liga",
+          "heim": false,
+          "gegner": "SV Schwarz-Gelb Bokel",
           "abgesetzt": false
         },
         {
