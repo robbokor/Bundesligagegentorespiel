@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-03T05:20:28.736Z",
+  "stand": "2026-12-04T06:08:12.904Z",
   "quelle": "fussball.de",
   "hinweis": "Nur Spielpaarungen. Die Ergebnisse sind auf fussball.de nicht maschinenlesbar und werden in der Anwendung von Hand nachgetragen.",
   "mannschaften": [
@@ -10,6 +10,16 @@
       "liga": "Verbandsliga",
       "spiele": [
         {
+          "nr": "202019033",
+          "datum": "2026-09-29",
+          "zeit": "19:15",
+          "wettbewerb": "Kreispokal",
+          "art": "pokal",
+          "heim": false,
+          "gegner": "TuS Westf. Neuenkirchen",
+          "abgesetzt": true
+        },
+        {
           "nr": "211097065",
           "datum": "2026-10-04",
           "zeit": "15:00",
@@ -17,7 +27,7 @@
           "art": "liga",
           "heim": true,
           "gegner": "Rot Weiss Ahlen",
-          "abgesetzt": true
+          "abgesetzt": false
         },
         {
           "nr": "211097075",
@@ -100,16 +110,6 @@
           "abgesetzt": false
         },
         {
-          "nr": "211097120",
-          "datum": "2026-11-29",
-          "zeit": "14:30",
-          "wettbewerb": "Verbandsliga",
-          "art": "liga",
-          "heim": false,
-          "gegner": "SuS Neuenkirchen",
-          "abgesetzt": true
-        },
-        {
           "nr": "240031460",
           "datum": "2027-01-23",
           "zeit": "15:00",
@@ -117,6 +117,16 @@
           "art": "freund",
           "heim": false,
           "gegner": "TuS Hiltrup I",
+          "abgesetzt": false
+        },
+        {
+          "nr": "211097120",
+          "datum": "2027-02-14",
+          "zeit": "14:30",
+          "wettbewerb": "Verbandsliga",
+          "art": "liga",
+          "heim": false,
+          "gegner": "SuS Neuenkirchen",
           "abgesetzt": false
         },
         {
@@ -197,16 +207,6 @@
           "art": "liga",
           "heim": true,
           "gegner": "SV Eintracht Ahaus",
-          "abgesetzt": false
-        },
-        {
-          "nr": "211097185",
-          "datum": "2027-04-18",
-          "zeit": "15:00",
-          "wettbewerb": "Verbandsliga",
-          "art": "liga",
-          "heim": false,
-          "gegner": "Rot Weiss Ahlen",
           "abgesetzt": true
         }
       ]
