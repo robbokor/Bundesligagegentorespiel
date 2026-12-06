@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-05T14:33:24.839Z",
+  "stand": "2026-12-06T14:33:22.045Z",
   "quelle": "fussball.de",
   "hinweis": "Nur Spielpaarungen. Die Ergebnisse sind auf fussball.de nicht maschinenlesbar und werden in der Anwendung von Hand nachgetragen.",
   "mannschaften": [
@@ -218,16 +218,6 @@
       "liga": "Kreisliga A",
       "spiele": [
         {
-          "nr": "210730025",
-          "datum": "2026-09-06",
-          "zeit": "12:30",
-          "wettbewerb": "Kreisliga A",
-          "art": "liga",
-          "heim": true,
-          "gegner": "TuS Westf. Neuenkirchen",
-          "abgesetzt": true
-        },
-        {
           "nr": "210730037",
           "datum": "2026-09-13",
           "zeit": "15:00",
@@ -235,7 +225,7 @@
           "art": "liga",
           "heim": false,
           "gegner": "VfL Rheda",
-          "abgesetzt": false
+          "abgesetzt": true
         },
         {
           "nr": "210730041",
@@ -415,6 +405,16 @@
           "art": "liga",
           "heim": true,
           "gegner": "Aramäer Rheda-Wiedenbrück",
+          "abgesetzt": false
+        },
+        {
+          "nr": "210730185",
+          "datum": "2027-04-18",
+          "zeit": "15:00",
+          "wettbewerb": "Kreisliga A",
+          "art": "liga",
+          "heim": false,
+          "gegner": "SCW Liemke",
           "abgesetzt": true
         }
       ]
