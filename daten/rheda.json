@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-07T17:19:06.081Z",
+  "stand": "2026-12-08T16:56:44.919Z",
   "quelle": "fussball.de",
   "hinweis": "Nur Spielpaarungen. Die Ergebnisse sind auf fussball.de nicht maschinenlesbar und werden in der Anwendung von Hand nachgetragen.",
   "mannschaften": [
@@ -110,6 +110,16 @@
           "abgesetzt": false
         },
         {
+          "nr": "240016388",
+          "datum": "2027-01-16",
+          "zeit": "15:00",
+          "wettbewerb": "Kreisfreundschaftsspiele",
+          "art": "freund",
+          "heim": true,
+          "gegner": "BV Bad Lippspringe",
+          "abgesetzt": false
+        },
+        {
           "nr": "240031460",
           "datum": "2027-01-23",
           "zeit": "15:00",
@@ -117,6 +127,36 @@
           "art": "freund",
           "heim": false,
           "gegner": "TuS Hiltrup I",
+          "abgesetzt": false
+        },
+        {
+          "nr": "240016389",
+          "datum": "2027-01-29",
+          "zeit": "19:00",
+          "wettbewerb": "Kreisfreundschaftsspiele",
+          "art": "freund",
+          "heim": true,
+          "gegner": "Spvg Steinhagen",
+          "abgesetzt": true
+        },
+        {
+          "nr": "240016390",
+          "datum": "2027-01-29",
+          "zeit": "19:00",
+          "wettbewerb": "Kreisfreundschaftsspiele",
+          "art": "freund",
+          "heim": true,
+          "gegner": "Delbrücker SC",
+          "abgesetzt": false
+        },
+        {
+          "nr": "240016391",
+          "datum": "2027-01-30",
+          "zeit": "15:00",
+          "wettbewerb": "Kreisfreundschaftsspiele",
+          "art": "freund",
+          "heim": true,
+          "gegner": "Spvg Steinhagen",
           "abgesetzt": false
         },
         {
@@ -167,46 +207,6 @@
           "art": "liga",
           "heim": false,
           "gegner": "SV Rödinghausen II",
-          "abgesetzt": false
-        },
-        {
-          "nr": "202019062",
-          "datum": "2027-03-17",
-          "zeit": "19:00",
-          "wettbewerb": "Kreispokal",
-          "art": "pokal",
-          "heim": false,
-          "gegner": "SW Sende",
-          "abgesetzt": false
-        },
-        {
-          "nr": "211097165",
-          "datum": "2027-03-21",
-          "zeit": "15:00",
-          "wettbewerb": "Verbandsliga",
-          "art": "liga",
-          "heim": false,
-          "gegner": "SF Ostinghausen",
-          "abgesetzt": false
-        },
-        {
-          "nr": "211097169",
-          "datum": "2027-04-04",
-          "zeit": "15:45",
-          "wettbewerb": "Verbandsliga",
-          "art": "liga",
-          "heim": false,
-          "gegner": "FC RW Kirchlengern",
-          "abgesetzt": false
-        },
-        {
-          "nr": "211097180",
-          "datum": "2027-04-11",
-          "zeit": "15:00",
-          "wettbewerb": "Verbandsliga",
-          "art": "liga",
-          "heim": true,
-          "gegner": "SV Eintracht Ahaus",
           "abgesetzt": true
         }
       ]
@@ -328,6 +328,26 @@
           "abgesetzt": false
         },
         {
+          "nr": "240016392",
+          "datum": "2027-01-17",
+          "zeit": "13:30",
+          "wettbewerb": "Kreisfreundschaftsspiele",
+          "art": "freund",
+          "heim": true,
+          "gegner": "Druffeler SG",
+          "abgesetzt": false
+        },
+        {
+          "nr": "240016393",
+          "datum": "2027-02-14",
+          "zeit": "13:45",
+          "wettbewerb": "Kreisfreundschaftsspiele",
+          "art": "freund",
+          "heim": true,
+          "gegner": "Yildizspor 1968 Rheda",
+          "abgesetzt": false
+        },
+        {
           "nr": "210730127",
           "datum": "2027-02-21",
           "zeit": "12:00",
@@ -395,26 +415,6 @@
           "art": "liga",
           "heim": false,
           "gegner": "RW Mastholte",
-          "abgesetzt": false
-        },
-        {
-          "nr": "210730180",
-          "datum": "2027-04-11",
-          "zeit": "12:30",
-          "wettbewerb": "Kreisliga A",
-          "art": "liga",
-          "heim": true,
-          "gegner": "Aramäer Rheda-Wiedenbrück",
-          "abgesetzt": false
-        },
-        {
-          "nr": "210730185",
-          "datum": "2027-04-18",
-          "zeit": "15:00",
-          "wettbewerb": "Kreisliga A",
-          "art": "liga",
-          "heim": false,
-          "gegner": "SCW Liemke",
           "abgesetzt": true
         }
       ]
