@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-09T19:09:33.718Z",
+  "stand": "2026-12-10T21:03:43.104Z",
   "quelle": "fussball.de",
   "hinweis": "Nur Spielpaarungen. Die Ergebnisse sind auf fussball.de nicht maschinenlesbar und werden in der Anwendung von Hand nachgetragen.",
   "mannschaften": [
@@ -218,16 +218,6 @@
       "liga": "Kreisliga A",
       "spiele": [
         {
-          "nr": "210730037",
-          "datum": "2026-09-13",
-          "zeit": "15:00",
-          "wettbewerb": "Kreisliga A",
-          "art": "liga",
-          "heim": false,
-          "gegner": "VfL Rheda",
-          "abgesetzt": true
-        },
-        {
           "nr": "210730041",
           "datum": "2026-09-20",
           "zeit": "12:30",
@@ -235,7 +225,7 @@
           "art": "liga",
           "heim": true,
           "gegner": "RW Mastholte",
-          "abgesetzt": false
+          "abgesetzt": true
         },
         {
           "nr": "210730052",
@@ -325,7 +315,7 @@
           "art": "liga",
           "heim": false,
           "gegner": "SV Schwarz-Gelb Bokel",
-          "abgesetzt": false
+          "abgesetzt": true
         },
         {
           "nr": "240016392",
@@ -415,6 +405,16 @@
           "art": "liga",
           "heim": false,
           "gegner": "RW Mastholte",
+          "abgesetzt": false
+        },
+        {
+          "nr": "210730180",
+          "datum": "2027-04-11",
+          "zeit": "12:30",
+          "wettbewerb": "Kreisliga A",
+          "art": "liga",
+          "heim": true,
+          "gegner": "Aramäer Rheda-Wiedenbrück",
           "abgesetzt": true
         }
       ]
