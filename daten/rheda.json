@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-16T16:09:11.962Z",
+  "stand": "2026-12-17T11:48:11.948Z",
   "quelle": "fussball.de",
   "hinweis": "Nur Spielpaarungen. Die Ergebnisse sind auf fussball.de nicht maschinenlesbar und werden in der Anwendung von Hand nachgetragen.",
   "mannschaften": [
@@ -318,16 +318,6 @@
           "abgesetzt": false
         },
         {
-          "nr": "210730112",
-          "datum": "2026-12-20",
-          "zeit": "13:00",
-          "wettbewerb": "Kreisliga A",
-          "art": "liga",
-          "heim": true,
-          "gegner": "SV Schwarz-Gelb Bokel",
-          "abgesetzt": false
-        },
-        {
           "nr": "240016392",
           "datum": "2027-01-17",
           "zeit": "13:30",
@@ -338,6 +328,16 @@
           "abgesetzt": false
         },
         {
+          "nr": "210730112",
+          "datum": "2027-02-14",
+          "zeit": "13:00",
+          "wettbewerb": "Kreisliga A",
+          "art": "liga",
+          "heim": false,
+          "gegner": "SV Schwarz-Gelb Bokel",
+          "abgesetzt": false
+        },
+        {
           "nr": "240016393",
           "datum": "2027-02-14",
           "zeit": "13:45",
@@ -345,7 +345,7 @@
           "art": "freund",
           "heim": true,
           "gegner": "Yildizspor 1968 Rheda",
-          "abgesetzt": false
+          "abgesetzt": true
         },
         {
           "nr": "210730127",
