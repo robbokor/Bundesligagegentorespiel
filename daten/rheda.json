@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-21T13:19:30.067Z",
+  "stand": "2026-12-22T12:51:11.885Z",
   "quelle": "fussball.de",
   "hinweis": "Nur Spielpaarungen. Die Ergebnisse sind auf fussball.de nicht maschinenlesbar und werden in der Anwendung von Hand nachgetragen.",
   "mannschaften": [
@@ -328,6 +328,16 @@
           "abgesetzt": false
         },
         {
+          "nr": "240023216",
+          "datum": "2027-01-31",
+          "zeit": "13:00",
+          "wettbewerb": "Kreisfreundschaftsspiele",
+          "art": "freund",
+          "heim": false,
+          "gegner": "Rot-Weiß Vellern II",
+          "abgesetzt": false
+        },
+        {
           "nr": "210730112",
           "datum": "2027-02-14",
           "zeit": "13:00",
@@ -405,16 +415,6 @@
           "art": "liga",
           "heim": false,
           "gegner": "SV Avenwedde II",
-          "abgesetzt": false
-        },
-        {
-          "nr": "210730169",
-          "datum": "2027-04-04",
-          "zeit": "15:00",
-          "wettbewerb": "Kreisliga A",
-          "art": "liga",
-          "heim": false,
-          "gegner": "RW Mastholte",
           "abgesetzt": true
         }
       ]
