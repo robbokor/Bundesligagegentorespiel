@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-29T13:46:19.159Z",
+  "stand": "2026-12-30T12:58:44.275Z",
   "quelle": "fussball.de",
   "hinweis": "Nur Spielpaarungen. Die Ergebnisse sind auf fussball.de nicht maschinenlesbar und werden in der Anwendung von Hand nachgetragen.",
   "mannschaften": [
@@ -110,6 +110,36 @@
           "abgesetzt": false
         },
         {
+          "nr": "196674015",
+          "datum": "2027-01-09",
+          "zeit": "16:30",
+          "wettbewerb": "Vereinsturnier",
+          "art": "turnier",
+          "heim": false,
+          "gegner": "Tur Abdin Gütersloh",
+          "abgesetzt": false
+        },
+        {
+          "nr": "196674014",
+          "datum": "2027-01-09",
+          "zeit": "17:30",
+          "wettbewerb": "Vereinsturnier",
+          "art": "turnier",
+          "heim": true,
+          "gegner": "SC Wiedenbrück Ü32 (HÜ32)",
+          "abgesetzt": false
+        },
+        {
+          "nr": "196674017",
+          "datum": "2027-01-09",
+          "zeit": "18:30",
+          "wettbewerb": "Vereinsturnier",
+          "art": "turnier",
+          "heim": false,
+          "gegner": "SV Häger",
+          "abgesetzt": false
+        },
+        {
           "nr": "240016388",
           "datum": "2027-01-16",
           "zeit": "15:00",
@@ -177,36 +207,6 @@
           "art": "liga",
           "heim": false,
           "gegner": "SuS Neuenkirchen",
-          "abgesetzt": false
-        },
-        {
-          "nr": "211097135",
-          "datum": "2027-02-21",
-          "zeit": "15:00",
-          "wettbewerb": "Verbandsliga",
-          "art": "liga",
-          "heim": true,
-          "gegner": "SV Mesum",
-          "abgesetzt": false
-        },
-        {
-          "nr": "211097137",
-          "datum": "2027-02-28",
-          "zeit": "15:00",
-          "wettbewerb": "Verbandsliga",
-          "art": "liga",
-          "heim": false,
-          "gegner": "VfL Theesen",
-          "abgesetzt": false
-        },
-        {
-          "nr": "211097150",
-          "datum": "2027-03-07",
-          "zeit": "15:00",
-          "wettbewerb": "Verbandsliga",
-          "art": "liga",
-          "heim": true,
-          "gegner": "Lüner SV",
           "abgesetzt": true
         }
       ]
